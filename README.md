@@ -5,7 +5,7 @@ views through Sky-Watcher Maksutov telescopes and their existing stock eyepieces
 VS Code Project Manager lists this repository as **Space · Stellarium Lab**.
 
 The shared application configuration belongs to the separate `RoTorEx/config`
-repository at `Development/config/dotfiles/stellarium/`. This project owns the
+repository at `Development/platform/config/dotfiles/stellarium/`. This project owns the
 workflow and API helper, not a second copy of the application state.
 
 For the meaning of Telescope/Ocular/Lens, the Vortex binocular, grouped device
@@ -17,8 +17,8 @@ selection menu. Owned `[Existing]` instruments form the first block,
 
 ## Setup and operation
 
-Keep this checkout at `Development/personal/projects/space/stellarium-lab` beside
-the existing Development/config checkout. Install Stellarium, quit it, and
+Keep this checkout at `Development/personal/projects/learning/stellarium-lab` beside
+the existing Development/platform/config checkout. Install Stellarium, quit it, and
 install the configuration link with the system Bash. Linking needs no Python or
 virtual environment. The API commands below require Python 3's standard library:
 

@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent
 LOCAL = ROOT / ".local"
 EYEPIECES = json.loads((ROOT / "eyepieces.json").read_text())["eyepieces"]
 BASE = "http://127.0.0.1:8090/api/"
-CONFIG = ROOT.parents[3] / "config/dotfiles/stellarium/user"
+CONFIG = ROOT.parents[3] / "platform/config/dotfiles/stellarium/user"
 TELESCOPES = {
     70: "Celestron PowerSeeker 70EQ 70/700 (model unconfirmed)",
     102: "Sky-Watcher. MAK 102/1300",

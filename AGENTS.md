@@ -7,7 +7,7 @@ combinations in the installed Stellarium desktop application.
 - Use `docs/optics.md` for complete wide-field presets and observing explanations.
   Prefer `view` or `tour` to manually mixing a telescope, ocular and lens. A
   binocular is a complete ocular-list entry and uses no separate telescope.
-- Shared application state belongs to `Development/config/dotfiles/stellarium/`.
+- Shared application state belongs to `Development/platform/config/dotfiles/stellarium/`.
   Do not create a second configuration copy here.
 - Work personally. Preserve existing equipment, observer settings, and user data.
 - Use the installed version's HTTP API. Read available properties before changing
